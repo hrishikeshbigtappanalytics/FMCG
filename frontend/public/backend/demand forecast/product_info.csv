@@ -1,0 +1,16 @@
+sku_id,brand,category,sub_category
+SKU_01_250,FizzUp,Carbonated beverage,Cola
+SKU_01_500,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,FizzUp,Carbonated beverage,Cola
+SKU_02_250,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_03_250,Bolt,Energy drink,Performance Energy
+SKU_03_500,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Bolt,Energy drink,Performance Energy
+SKU_04_250,Citra,Juice,Orange Juice
+SKU_04_500,Citra,Juice,Orange Juice
+SKU_04_1000,Citra,Juice,Orange Juice
+SKU_05_250,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Tropica,Juice,Mixed Fruit Juice

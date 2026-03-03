@@ -1,0 +1,526 @@
+sku_id,city,date,forecast_qty,brand,category,sub_category
+SKU_01_1000,Bangalore,30-12-2024,12.203666666666669,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Bangalore,31-12-2024,18.61276666666667,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Bangalore,01-01-2025,15.582,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Bangalore,02-01-2025,17.406,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Bangalore,03-01-2025,17.43133333333333,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Bangalore,04-01-2025,17.539333333333335,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Bangalore,05-01-2025,17.026,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Chennai,30-12-2024,21.8435,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Chennai,31-12-2024,21.582,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Chennai,01-01-2025,21.866,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Chennai,02-01-2025,21.662,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Chennai,03-01-2025,23.286,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Chennai,04-01-2025,25.438,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Chennai,05-01-2025,25.186,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Delhi,30-12-2024,13.416714285714288,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Delhi,31-12-2024,13.884,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Delhi,01-01-2025,13.832666666666666,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Delhi,02-01-2025,13.46,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Delhi,03-01-2025,13.022,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Delhi,04-01-2025,12.86,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Delhi,05-01-2025,13.17,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Mumbai,30-12-2024,25.0605,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Mumbai,31-12-2024,23.874,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Mumbai,01-01-2025,23.922,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Mumbai,02-01-2025,24.245,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Mumbai,03-01-2025,28.23133333333333,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Mumbai,04-01-2025,28.214,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Mumbai,05-01-2025,28.254,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Pune,30-12-2024,9.010166666666668,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Pune,31-12-2024,10.872,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Pune,01-01-2025,10.15,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Pune,02-01-2025,11.095166666666666,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Pune,03-01-2025,11.607333333333331,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Pune,04-01-2025,12.626,FizzUp,Carbonated beverage,Cola
+SKU_01_1000,Pune,05-01-2025,13.022,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Bangalore,30-12-2024,10.746,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Bangalore,31-12-2024,12.844,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Bangalore,01-01-2025,12.766,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Bangalore,02-01-2025,12.78,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Bangalore,03-01-2025,14.146,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Bangalore,04-01-2025,14.412,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Bangalore,05-01-2025,14.624,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Chennai,30-12-2024,30.278,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Chennai,31-12-2024,29.218,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Chennai,01-01-2025,29.126,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Chennai,02-01-2025,27.218,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Chennai,03-01-2025,27.506,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Chennai,04-01-2025,28.74,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Chennai,05-01-2025,27.844,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Delhi,30-12-2024,8.661380952380952,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Delhi,31-12-2024,12.345,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Delhi,01-01-2025,11.578,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Delhi,02-01-2025,12.648,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Delhi,03-01-2025,13.686,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Delhi,04-01-2025,13.718,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Delhi,05-01-2025,14.82,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Mumbai,30-12-2024,11.059333333333337,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Mumbai,31-12-2024,14.292,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Mumbai,01-01-2025,15.546,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Mumbai,02-01-2025,16.998,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Mumbai,03-01-2025,17.796666666666667,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Mumbai,04-01-2025,19.114,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Mumbai,05-01-2025,18.34,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Pune,30-12-2024,28.236,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Pune,31-12-2024,37.58,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Pune,01-01-2025,34.328,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Pune,02-01-2025,34.038,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Pune,03-01-2025,38.00666666666668,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Pune,04-01-2025,41.502,FizzUp,Carbonated beverage,Cola
+SKU_01_250,Pune,05-01-2025,41.654,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Bangalore,30-12-2024,22.48,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Bangalore,31-12-2024,22.094,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Bangalore,01-01-2025,21.88,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Bangalore,02-01-2025,21.674,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Bangalore,03-01-2025,23.89,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Bangalore,04-01-2025,25.28,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Bangalore,05-01-2025,26.34,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Chennai,30-12-2024,25.419,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Chennai,31-12-2024,25.2182,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Chennai,01-01-2025,25.352,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Chennai,02-01-2025,25.24566666666667,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Chennai,03-01-2025,26.62666666666667,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Chennai,04-01-2025,28.178,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Chennai,05-01-2025,33.716,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Delhi,30-12-2024,17.962,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Delhi,31-12-2024,25.928,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Delhi,01-01-2025,26.342,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Delhi,02-01-2025,24.05733333333333,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Delhi,03-01-2025,25.116,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Delhi,04-01-2025,29.0755,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Delhi,05-01-2025,28.69,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Mumbai,30-12-2024,18.656,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Mumbai,31-12-2024,21.939380952380954,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Mumbai,01-01-2025,20.626,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Mumbai,02-01-2025,22.5,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Mumbai,03-01-2025,26.034,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Mumbai,04-01-2025,27.186,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Mumbai,05-01-2025,35.726666666666674,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Pune,30-12-2024,22.209,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Pune,31-12-2024,21.748,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Pune,01-01-2025,21.878,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Pune,02-01-2025,22.582,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Pune,03-01-2025,24.088,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Pune,04-01-2025,26.4214,FizzUp,Carbonated beverage,Cola
+SKU_01_500,Pune,05-01-2025,29.08,FizzUp,Carbonated beverage,Cola
+SKU_02_1000,Bangalore,30-12-2024,32.29933333333334,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Bangalore,31-12-2024,34.246,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Bangalore,01-01-2025,33.41,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Bangalore,02-01-2025,34.01666666666667,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Bangalore,03-01-2025,35.428,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Bangalore,04-01-2025,37.72,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Bangalore,05-01-2025,36.91,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Chennai,30-12-2024,22.086,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Chennai,31-12-2024,26.148,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Chennai,01-01-2025,25.818,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Chennai,02-01-2025,26.49,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Chennai,03-01-2025,26.368,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Chennai,04-01-2025,28.208,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Chennai,05-01-2025,28.24,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Delhi,30-12-2024,34.054,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Delhi,31-12-2024,36.272,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Delhi,01-01-2025,37.66,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Delhi,02-01-2025,37.348,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Delhi,03-01-2025,41.744,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Delhi,04-01-2025,44.37,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Delhi,05-01-2025,45.19,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Mumbai,30-12-2024,28.68,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Mumbai,31-12-2024,28.02,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Mumbai,01-01-2025,30.25,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Mumbai,02-01-2025,27.44,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Mumbai,03-01-2025,29.468,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Mumbai,04-01-2025,30.352,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Mumbai,05-01-2025,30.692,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Pune,30-12-2024,45.758,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Pune,31-12-2024,44.54,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Pune,01-01-2025,43.914,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Pune,02-01-2025,51.082,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Pune,03-01-2025,46.794,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Pune,04-01-2025,53.828,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_1000,Pune,05-01-2025,49.422,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Bangalore,30-12-2024,20.309600000000003,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Bangalore,31-12-2024,18.80933333333333,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Bangalore,01-01-2025,20.88096190476191,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Bangalore,02-01-2025,19.682,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Bangalore,03-01-2025,20.774,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Bangalore,04-01-2025,18.83,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Bangalore,05-01-2025,20.06002857142857,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Chennai,30-12-2024,49.424,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Chennai,31-12-2024,57.416,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Chennai,01-01-2025,54.224,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Chennai,02-01-2025,56.188,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Chennai,03-01-2025,56.214,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Chennai,04-01-2025,60.436,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Chennai,05-01-2025,57.8,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Delhi,30-12-2024,25.1311,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Delhi,31-12-2024,25.2182,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Delhi,01-01-2025,23.261666666666667,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Delhi,02-01-2025,23.642666666666667,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Delhi,03-01-2025,25.352400000000003,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Delhi,04-01-2025,27.574,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Delhi,05-01-2025,33.7,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Mumbai,30-12-2024,24.726,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Mumbai,31-12-2024,28.002,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Mumbai,01-01-2025,27.37,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Mumbai,02-01-2025,28.114,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Mumbai,03-01-2025,28.918,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Mumbai,04-01-2025,30.194,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Mumbai,05-01-2025,31.856,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Pune,30-12-2024,55.758,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Pune,31-12-2024,53.966,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Pune,01-01-2025,55.56,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Pune,02-01-2025,54.9,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Pune,03-01-2025,57.32,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Pune,04-01-2025,61.444,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_250,Pune,05-01-2025,56.192,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Bangalore,30-12-2024,36.016,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Bangalore,31-12-2024,44.162,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Bangalore,01-01-2025,40.422,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Bangalore,02-01-2025,41.692,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Bangalore,03-01-2025,45.284,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Bangalore,04-01-2025,47.636,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Bangalore,05-01-2025,46.158,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Chennai,30-12-2024,45.542,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Chennai,31-12-2024,44.134,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Chennai,01-01-2025,44.348,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Chennai,02-01-2025,43.092,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Chennai,03-01-2025,51.164,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Chennai,04-01-2025,49.112,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Chennai,05-01-2025,49.39,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Delhi,30-12-2024,15.73,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Delhi,31-12-2024,22.724,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Delhi,01-01-2025,22.312,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Delhi,02-01-2025,23.804,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Delhi,03-01-2025,24.54733333333333,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Delhi,04-01-2025,28.9415,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Delhi,05-01-2025,27.962,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Mumbai,30-12-2024,28.178,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Mumbai,31-12-2024,29.15,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Mumbai,01-01-2025,27.308,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Mumbai,02-01-2025,26.516,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Mumbai,03-01-2025,27.326,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Mumbai,04-01-2025,27.43,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Mumbai,05-01-2025,25.55,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Pune,30-12-2024,26.634,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Pune,31-12-2024,29.536,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Pune,01-01-2025,28.658,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Pune,02-01-2025,28.626,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Pune,03-01-2025,29.342,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Pune,04-01-2025,30.634,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_02_500,Pune,05-01-2025,30.91,FreshFizz,Carbonated beverage,Lemon Soda
+SKU_03_1000,Bangalore,30-12-2024,40.242,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Bangalore,31-12-2024,36.59,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Bangalore,01-01-2025,35.956,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Bangalore,02-01-2025,35.308,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Bangalore,03-01-2025,35.342,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Bangalore,04-01-2025,36.756,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Bangalore,05-01-2025,36.264,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Chennai,30-12-2024,52.8,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Chennai,31-12-2024,54.718,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Chennai,01-01-2025,53.636,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Chennai,02-01-2025,55.102,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Chennai,03-01-2025,56.968,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Chennai,04-01-2025,61.562,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Chennai,05-01-2025,59.254,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Delhi,30-12-2024,38.138,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Delhi,31-12-2024,32.062,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Delhi,01-01-2025,34.278,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Delhi,02-01-2025,35.014,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Delhi,03-01-2025,37.608,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Delhi,04-01-2025,38.372,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Delhi,05-01-2025,37.492,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Mumbai,30-12-2024,24.622666666666664,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Mumbai,31-12-2024,25.9517,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Mumbai,01-01-2025,26.544,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Mumbai,02-01-2025,27.56383333333333,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Mumbai,03-01-2025,30.68,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Mumbai,04-01-2025,30.476,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Mumbai,05-01-2025,32.068,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Pune,30-12-2024,52.206,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Pune,31-12-2024,54.722,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Pune,01-01-2025,53.452,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Pune,02-01-2025,55.098,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Pune,03-01-2025,53.88,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Pune,04-01-2025,58.166,Bolt,Energy drink,Performance Energy
+SKU_03_1000,Pune,05-01-2025,56.54,Bolt,Energy drink,Performance Energy
+SKU_03_250,Bangalore,30-12-2024,30.808,Bolt,Energy drink,Performance Energy
+SKU_03_250,Bangalore,31-12-2024,35.152,Bolt,Energy drink,Performance Energy
+SKU_03_250,Bangalore,01-01-2025,34.894666666666666,Bolt,Energy drink,Performance Energy
+SKU_03_250,Bangalore,02-01-2025,35.14,Bolt,Energy drink,Performance Energy
+SKU_03_250,Bangalore,03-01-2025,37.6,Bolt,Energy drink,Performance Energy
+SKU_03_250,Bangalore,04-01-2025,39.124,Bolt,Energy drink,Performance Energy
+SKU_03_250,Bangalore,05-01-2025,38.722,Bolt,Energy drink,Performance Energy
+SKU_03_250,Chennai,30-12-2024,41.754,Bolt,Energy drink,Performance Energy
+SKU_03_250,Chennai,31-12-2024,44.474,Bolt,Energy drink,Performance Energy
+SKU_03_250,Chennai,01-01-2025,42.638,Bolt,Energy drink,Performance Energy
+SKU_03_250,Chennai,02-01-2025,43.324,Bolt,Energy drink,Performance Energy
+SKU_03_250,Chennai,03-01-2025,43.546,Bolt,Energy drink,Performance Energy
+SKU_03_250,Chennai,04-01-2025,44.244,Bolt,Energy drink,Performance Energy
+SKU_03_250,Chennai,05-01-2025,44.186,Bolt,Energy drink,Performance Energy
+SKU_03_250,Delhi,30-12-2024,20.014,Bolt,Energy drink,Performance Energy
+SKU_03_250,Delhi,31-12-2024,21.126,Bolt,Energy drink,Performance Energy
+SKU_03_250,Delhi,01-01-2025,22.632,Bolt,Energy drink,Performance Energy
+SKU_03_250,Delhi,02-01-2025,23.8,Bolt,Energy drink,Performance Energy
+SKU_03_250,Delhi,03-01-2025,25.83673333333333,Bolt,Energy drink,Performance Energy
+SKU_03_250,Delhi,04-01-2025,28.096,Bolt,Energy drink,Performance Energy
+SKU_03_250,Delhi,05-01-2025,28.23,Bolt,Energy drink,Performance Energy
+SKU_03_250,Mumbai,30-12-2024,27.767666666666667,Bolt,Energy drink,Performance Energy
+SKU_03_250,Mumbai,31-12-2024,30.754,Bolt,Energy drink,Performance Energy
+SKU_03_250,Mumbai,01-01-2025,30.532,Bolt,Energy drink,Performance Energy
+SKU_03_250,Mumbai,02-01-2025,31.934,Bolt,Energy drink,Performance Energy
+SKU_03_250,Mumbai,03-01-2025,32.43933333333333,Bolt,Energy drink,Performance Energy
+SKU_03_250,Mumbai,04-01-2025,35.942,Bolt,Energy drink,Performance Energy
+SKU_03_250,Mumbai,05-01-2025,34.282,Bolt,Energy drink,Performance Energy
+SKU_03_250,Pune,30-12-2024,24.98133333333333,Bolt,Energy drink,Performance Energy
+SKU_03_250,Pune,31-12-2024,25.606,Bolt,Energy drink,Performance Energy
+SKU_03_250,Pune,01-01-2025,24.16333333333333,Bolt,Energy drink,Performance Energy
+SKU_03_250,Pune,02-01-2025,22.98819047619048,Bolt,Energy drink,Performance Energy
+SKU_03_250,Pune,03-01-2025,27.320666666666664,Bolt,Energy drink,Performance Energy
+SKU_03_250,Pune,04-01-2025,31.759,Bolt,Energy drink,Performance Energy
+SKU_03_250,Pune,05-01-2025,29.436,Bolt,Energy drink,Performance Energy
+SKU_03_500,Bangalore,30-12-2024,32.852,Bolt,Energy drink,Performance Energy
+SKU_03_500,Bangalore,31-12-2024,31.372,Bolt,Energy drink,Performance Energy
+SKU_03_500,Bangalore,01-01-2025,32.72,Bolt,Energy drink,Performance Energy
+SKU_03_500,Bangalore,02-01-2025,32.048,Bolt,Energy drink,Performance Energy
+SKU_03_500,Bangalore,03-01-2025,33.882,Bolt,Energy drink,Performance Energy
+SKU_03_500,Bangalore,04-01-2025,35.576,Bolt,Energy drink,Performance Energy
+SKU_03_500,Bangalore,05-01-2025,36.602,Bolt,Energy drink,Performance Energy
+SKU_03_500,Chennai,30-12-2024,44.762,Bolt,Energy drink,Performance Energy
+SKU_03_500,Chennai,31-12-2024,48.63,Bolt,Energy drink,Performance Energy
+SKU_03_500,Chennai,01-01-2025,44.756,Bolt,Energy drink,Performance Energy
+SKU_03_500,Chennai,02-01-2025,48.388,Bolt,Energy drink,Performance Energy
+SKU_03_500,Chennai,03-01-2025,47.312,Bolt,Energy drink,Performance Energy
+SKU_03_500,Chennai,04-01-2025,51.574,Bolt,Energy drink,Performance Energy
+SKU_03_500,Chennai,05-01-2025,50.002,Bolt,Energy drink,Performance Energy
+SKU_03_500,Delhi,30-12-2024,38.44,Bolt,Energy drink,Performance Energy
+SKU_03_500,Delhi,31-12-2024,41.322,Bolt,Energy drink,Performance Energy
+SKU_03_500,Delhi,01-01-2025,39.72,Bolt,Energy drink,Performance Energy
+SKU_03_500,Delhi,02-01-2025,39.61,Bolt,Energy drink,Performance Energy
+SKU_03_500,Delhi,03-01-2025,42.388,Bolt,Energy drink,Performance Energy
+SKU_03_500,Delhi,04-01-2025,46.078,Bolt,Energy drink,Performance Energy
+SKU_03_500,Delhi,05-01-2025,44.214,Bolt,Energy drink,Performance Energy
+SKU_03_500,Mumbai,30-12-2024,42.022,Bolt,Energy drink,Performance Energy
+SKU_03_500,Mumbai,31-12-2024,41.072,Bolt,Energy drink,Performance Energy
+SKU_03_500,Mumbai,01-01-2025,40.674,Bolt,Energy drink,Performance Energy
+SKU_03_500,Mumbai,02-01-2025,41.266,Bolt,Energy drink,Performance Energy
+SKU_03_500,Mumbai,03-01-2025,42.012,Bolt,Energy drink,Performance Energy
+SKU_03_500,Mumbai,04-01-2025,47.71,Bolt,Energy drink,Performance Energy
+SKU_03_500,Mumbai,05-01-2025,45.724,Bolt,Energy drink,Performance Energy
+SKU_03_500,Pune,30-12-2024,31.789619047619045,Bolt,Energy drink,Performance Energy
+SKU_03_500,Pune,31-12-2024,34.334,Bolt,Energy drink,Performance Energy
+SKU_03_500,Pune,01-01-2025,33.378,Bolt,Energy drink,Performance Energy
+SKU_03_500,Pune,02-01-2025,34.01666666666667,Bolt,Energy drink,Performance Energy
+SKU_03_500,Pune,03-01-2025,35.472,Bolt,Energy drink,Performance Energy
+SKU_03_500,Pune,04-01-2025,37.808,Bolt,Energy drink,Performance Energy
+SKU_03_500,Pune,05-01-2025,40.186,Bolt,Energy drink,Performance Energy
+SKU_04_1000,Bangalore,30-12-2024,24.976,Citra,Juice,Orange Juice
+SKU_04_1000,Bangalore,31-12-2024,24.87,Citra,Juice,Orange Juice
+SKU_04_1000,Bangalore,01-01-2025,23.357666666666667,Citra,Juice,Orange Juice
+SKU_04_1000,Bangalore,02-01-2025,24.020857142857142,Citra,Juice,Orange Juice
+SKU_04_1000,Bangalore,03-01-2025,25.013066666666667,Citra,Juice,Orange Juice
+SKU_04_1000,Bangalore,04-01-2025,27.422,Citra,Juice,Orange Juice
+SKU_04_1000,Bangalore,05-01-2025,28.32,Citra,Juice,Orange Juice
+SKU_04_1000,Chennai,30-12-2024,38.522,Citra,Juice,Orange Juice
+SKU_04_1000,Chennai,31-12-2024,41.07,Citra,Juice,Orange Juice
+SKU_04_1000,Chennai,01-01-2025,41.562,Citra,Juice,Orange Juice
+SKU_04_1000,Chennai,02-01-2025,42.748,Citra,Juice,Orange Juice
+SKU_04_1000,Chennai,03-01-2025,44.086,Citra,Juice,Orange Juice
+SKU_04_1000,Chennai,04-01-2025,44.856,Citra,Juice,Orange Juice
+SKU_04_1000,Chennai,05-01-2025,44.248,Citra,Juice,Orange Juice
+SKU_04_1000,Delhi,30-12-2024,40.286,Citra,Juice,Orange Juice
+SKU_04_1000,Delhi,31-12-2024,40.274,Citra,Juice,Orange Juice
+SKU_04_1000,Delhi,01-01-2025,38.474,Citra,Juice,Orange Juice
+SKU_04_1000,Delhi,02-01-2025,39.72,Citra,Juice,Orange Juice
+SKU_04_1000,Delhi,03-01-2025,43.216,Citra,Juice,Orange Juice
+SKU_04_1000,Delhi,04-01-2025,47.282,Citra,Juice,Orange Juice
+SKU_04_1000,Delhi,05-01-2025,43.12,Citra,Juice,Orange Juice
+SKU_04_1000,Mumbai,30-12-2024,33.24,Citra,Juice,Orange Juice
+SKU_04_1000,Mumbai,31-12-2024,35.4,Citra,Juice,Orange Juice
+SKU_04_1000,Mumbai,01-01-2025,33.668,Citra,Juice,Orange Juice
+SKU_04_1000,Mumbai,02-01-2025,34.152,Citra,Juice,Orange Juice
+SKU_04_1000,Mumbai,03-01-2025,38.174,Citra,Juice,Orange Juice
+SKU_04_1000,Mumbai,04-01-2025,37.528,Citra,Juice,Orange Juice
+SKU_04_1000,Mumbai,05-01-2025,38.632,Citra,Juice,Orange Juice
+SKU_04_1000,Pune,30-12-2024,43.488,Citra,Juice,Orange Juice
+SKU_04_1000,Pune,31-12-2024,44.628,Citra,Juice,Orange Juice
+SKU_04_1000,Pune,01-01-2025,43.05,Citra,Juice,Orange Juice
+SKU_04_1000,Pune,02-01-2025,51.122,Citra,Juice,Orange Juice
+SKU_04_1000,Pune,03-01-2025,49.17,Citra,Juice,Orange Juice
+SKU_04_1000,Pune,04-01-2025,54.75,Citra,Juice,Orange Juice
+SKU_04_1000,Pune,05-01-2025,52.298,Citra,Juice,Orange Juice
+SKU_04_250,Bangalore,30-12-2024,42.774,Citra,Juice,Orange Juice
+SKU_04_250,Bangalore,31-12-2024,43.124,Citra,Juice,Orange Juice
+SKU_04_250,Bangalore,01-01-2025,43.576,Citra,Juice,Orange Juice
+SKU_04_250,Bangalore,02-01-2025,42.174,Citra,Juice,Orange Juice
+SKU_04_250,Bangalore,03-01-2025,51.676,Citra,Juice,Orange Juice
+SKU_04_250,Bangalore,04-01-2025,50.17,Citra,Juice,Orange Juice
+SKU_04_250,Bangalore,05-01-2025,49.866,Citra,Juice,Orange Juice
+SKU_04_250,Chennai,30-12-2024,53.17,Citra,Juice,Orange Juice
+SKU_04_250,Chennai,31-12-2024,52.348,Citra,Juice,Orange Juice
+SKU_04_250,Chennai,01-01-2025,54.684,Citra,Juice,Orange Juice
+SKU_04_250,Chennai,02-01-2025,53.386,Citra,Juice,Orange Juice
+SKU_04_250,Chennai,03-01-2025,54.918,Citra,Juice,Orange Juice
+SKU_04_250,Chennai,04-01-2025,59.388,Citra,Juice,Orange Juice
+SKU_04_250,Chennai,05-01-2025,58.126,Citra,Juice,Orange Juice
+SKU_04_250,Delhi,30-12-2024,50.236,Citra,Juice,Orange Juice
+SKU_04_250,Delhi,31-12-2024,50.98,Citra,Juice,Orange Juice
+SKU_04_250,Delhi,01-01-2025,52.818,Citra,Juice,Orange Juice
+SKU_04_250,Delhi,02-01-2025,52.92,Citra,Juice,Orange Juice
+SKU_04_250,Delhi,03-01-2025,54.732,Citra,Juice,Orange Juice
+SKU_04_250,Delhi,04-01-2025,59.784,Citra,Juice,Orange Juice
+SKU_04_250,Delhi,05-01-2025,57.672,Citra,Juice,Orange Juice
+SKU_04_250,Mumbai,30-12-2024,36.295,Citra,Juice,Orange Juice
+SKU_04_250,Mumbai,31-12-2024,37.846,Citra,Juice,Orange Juice
+SKU_04_250,Mumbai,01-01-2025,40.03,Citra,Juice,Orange Juice
+SKU_04_250,Mumbai,02-01-2025,39.098,Citra,Juice,Orange Juice
+SKU_04_250,Mumbai,03-01-2025,40.384,Citra,Juice,Orange Juice
+SKU_04_250,Mumbai,04-01-2025,44.068,Citra,Juice,Orange Juice
+SKU_04_250,Mumbai,05-01-2025,42.75,Citra,Juice,Orange Juice
+SKU_04_250,Pune,30-12-2024,53.914,Citra,Juice,Orange Juice
+SKU_04_250,Pune,31-12-2024,51.45,Citra,Juice,Orange Juice
+SKU_04_250,Pune,01-01-2025,54.77,Citra,Juice,Orange Juice
+SKU_04_250,Pune,02-01-2025,53.038,Citra,Juice,Orange Juice
+SKU_04_250,Pune,03-01-2025,55.776,Citra,Juice,Orange Juice
+SKU_04_250,Pune,04-01-2025,57.568,Citra,Juice,Orange Juice
+SKU_04_250,Pune,05-01-2025,57.486,Citra,Juice,Orange Juice
+SKU_04_500,Bangalore,30-12-2024,44.78,Citra,Juice,Orange Juice
+SKU_04_500,Bangalore,31-12-2024,42.692,Citra,Juice,Orange Juice
+SKU_04_500,Bangalore,01-01-2025,42.85,Citra,Juice,Orange Juice
+SKU_04_500,Bangalore,02-01-2025,41.276,Citra,Juice,Orange Juice
+SKU_04_500,Bangalore,03-01-2025,43.704,Citra,Juice,Orange Juice
+SKU_04_500,Bangalore,04-01-2025,44.884,Citra,Juice,Orange Juice
+SKU_04_500,Bangalore,05-01-2025,45.924,Citra,Juice,Orange Juice
+SKU_04_500,Chennai,30-12-2024,46.544,Citra,Juice,Orange Juice
+SKU_04_500,Chennai,31-12-2024,52.314,Citra,Juice,Orange Juice
+SKU_04_500,Chennai,01-01-2025,50.126,Citra,Juice,Orange Juice
+SKU_04_500,Chennai,02-01-2025,51.488,Citra,Juice,Orange Juice
+SKU_04_500,Chennai,03-01-2025,55.224,Citra,Juice,Orange Juice
+SKU_04_500,Chennai,04-01-2025,54.898,Citra,Juice,Orange Juice
+SKU_04_500,Chennai,05-01-2025,52.702,Citra,Juice,Orange Juice
+SKU_04_500,Delhi,30-12-2024,69.314,Citra,Juice,Orange Juice
+SKU_04_500,Delhi,31-12-2024,72.024,Citra,Juice,Orange Juice
+SKU_04_500,Delhi,01-01-2025,71.294,Citra,Juice,Orange Juice
+SKU_04_500,Delhi,02-01-2025,70.412,Citra,Juice,Orange Juice
+SKU_04_500,Delhi,03-01-2025,75.502,Citra,Juice,Orange Juice
+SKU_04_500,Delhi,04-01-2025,75.27,Citra,Juice,Orange Juice
+SKU_04_500,Delhi,05-01-2025,75.49,Citra,Juice,Orange Juice
+SKU_04_500,Mumbai,30-12-2024,53.03,Citra,Juice,Orange Juice
+SKU_04_500,Mumbai,31-12-2024,57.71,Citra,Juice,Orange Juice
+SKU_04_500,Mumbai,01-01-2025,53.602,Citra,Juice,Orange Juice
+SKU_04_500,Mumbai,02-01-2025,57.438,Citra,Juice,Orange Juice
+SKU_04_500,Mumbai,03-01-2025,58.844,Citra,Juice,Orange Juice
+SKU_04_500,Mumbai,04-01-2025,65.384,Citra,Juice,Orange Juice
+SKU_04_500,Mumbai,05-01-2025,57.332,Citra,Juice,Orange Juice
+SKU_04_500,Pune,30-12-2024,52.216,Citra,Juice,Orange Juice
+SKU_04_500,Pune,31-12-2024,52.576,Citra,Juice,Orange Juice
+SKU_04_500,Pune,01-01-2025,53.108,Citra,Juice,Orange Juice
+SKU_04_500,Pune,02-01-2025,54.358,Citra,Juice,Orange Juice
+SKU_04_500,Pune,03-01-2025,55.616,Citra,Juice,Orange Juice
+SKU_04_500,Pune,04-01-2025,57.74,Citra,Juice,Orange Juice
+SKU_04_500,Pune,05-01-2025,57.486,Citra,Juice,Orange Juice
+SKU_05_1000,Bangalore,30-12-2024,60.384,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Bangalore,31-12-2024,63.846,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Bangalore,01-01-2025,60.158,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Bangalore,02-01-2025,64.714,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Bangalore,03-01-2025,58.796,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Bangalore,04-01-2025,64.452,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Bangalore,05-01-2025,59.476,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Chennai,30-12-2024,66.508,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Chennai,31-12-2024,71.884,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Chennai,01-01-2025,70.126,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Chennai,02-01-2025,71.2,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Chennai,03-01-2025,72.622,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Chennai,04-01-2025,74.926,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Chennai,05-01-2025,73.782,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Delhi,30-12-2024,37.672,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Delhi,31-12-2024,43.394,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Delhi,01-01-2025,42.544,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Delhi,02-01-2025,42.164,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Delhi,03-01-2025,45.04,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Delhi,04-01-2025,45.87,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Delhi,05-01-2025,45.344,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Mumbai,30-12-2024,38.03,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Mumbai,31-12-2024,39.85,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Mumbai,01-01-2025,39.034,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Mumbai,02-01-2025,38.6,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Mumbai,03-01-2025,41.484,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Mumbai,04-01-2025,44.286,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Mumbai,05-01-2025,44.414,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Pune,30-12-2024,54.882,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Pune,31-12-2024,59.226,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Pune,01-01-2025,58.896,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Pune,02-01-2025,60.48,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Pune,03-01-2025,61.536,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Pune,04-01-2025,64.16,Tropica,Juice,Mixed Fruit Juice
+SKU_05_1000,Pune,05-01-2025,62.578,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Bangalore,30-12-2024,52.998,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Bangalore,31-12-2024,55.54,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Bangalore,01-01-2025,51.87,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Bangalore,02-01-2025,54.444,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Bangalore,03-01-2025,56.158,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Bangalore,04-01-2025,57.936,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Bangalore,05-01-2025,56.81,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Chennai,30-12-2024,52.626,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Chennai,31-12-2024,55.976,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Chennai,01-01-2025,51.67,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Chennai,02-01-2025,54.33,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Chennai,03-01-2025,56.966,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Chennai,04-01-2025,59.186,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Chennai,05-01-2025,57.462,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Delhi,30-12-2024,49.932,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Delhi,31-12-2024,51.644,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Delhi,01-01-2025,54.52,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Delhi,02-01-2025,53.262,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Delhi,03-01-2025,54.838,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Delhi,04-01-2025,57.476,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Delhi,05-01-2025,56.346,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Mumbai,30-12-2024,35.27,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Mumbai,31-12-2024,38.024,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Mumbai,01-01-2025,37.39,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Mumbai,02-01-2025,41.454,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Mumbai,03-01-2025,41.388,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Mumbai,04-01-2025,46.26,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Mumbai,05-01-2025,44.212,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Pune,30-12-2024,47.546,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Pune,31-12-2024,53.422,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Pune,01-01-2025,52.112,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Pune,02-01-2025,55.608,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Pune,03-01-2025,54.978,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Pune,04-01-2025,60.22,Tropica,Juice,Mixed Fruit Juice
+SKU_05_250,Pune,05-01-2025,57.042,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Bangalore,30-12-2024,50.024,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Bangalore,31-12-2024,56.64,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Bangalore,01-01-2025,53.692,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Bangalore,02-01-2025,55.658,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Bangalore,03-01-2025,54.784,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Bangalore,04-01-2025,60.194,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Bangalore,05-01-2025,56.224,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Chennai,30-12-2024,53.654,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Chennai,31-12-2024,59.386,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Chennai,01-01-2025,54.91,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Chennai,02-01-2025,57.22,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Chennai,03-01-2025,56.282,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Chennai,04-01-2025,60.336,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Chennai,05-01-2025,57.832,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Delhi,30-12-2024,46.38,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Delhi,31-12-2024,52.01,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Delhi,01-01-2025,50.098,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Delhi,02-01-2025,51.736,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Delhi,03-01-2025,54.738,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Delhi,04-01-2025,57.156,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Delhi,05-01-2025,54.528,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Mumbai,30-12-2024,57.556,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Mumbai,31-12-2024,58.514,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Mumbai,01-01-2025,59.292,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Mumbai,02-01-2025,59.838,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Mumbai,03-01-2025,64.47,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Mumbai,04-01-2025,63.112,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Mumbai,05-01-2025,62.586,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Pune,30-12-2024,46.968,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Pune,31-12-2024,53.942,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Pune,01-01-2025,53.854,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Pune,02-01-2025,55.832,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Pune,03-01-2025,54.728,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Pune,04-01-2025,58.858,Tropica,Juice,Mixed Fruit Juice
+SKU_05_500,Pune,05-01-2025,58.606,Tropica,Juice,Mixed Fruit Juice
